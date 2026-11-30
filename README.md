@@ -1,8 +1,8 @@
 # Leonardo Rebouças
 
-Desenvolvedor full stack em Vitória da Conquista, BA. Faço a API, o sistema web e o app mobile do mesmo produto: Java/Spring Boot ou Node.js no servidor, React na web e React Native com Expo no celular. Nos projetos mais recentes também integro LLMs por MCP.
+Desenvolvedor full stack. Construo aplicações web e mobile de ponta a ponta, da modelagem do banco à interface, com Java/Spring Boot, Node.js, React e React Native.
 
-O que eu faço melhor é lidar com regra de negócio. Gosto de sentar com quem opera, entender como o processo funciona de verdade (às vezes numa planilha, às vezes num caderno) e transformar isso em sistema que não quebra no caso que ninguém escreveu.
+Meu ponto forte são sistemas em que a regra de negócio é o centro: estoque, produção, vendas, financeiro e fluxos com várias etapas e permissões.
 
 Site: [leoreboucas.github.io](https://leoreboucas.github.io)
 
@@ -11,7 +11,7 @@ Site: [leoreboucas.github.io](https://leoreboucas.github.io)
 ### OrdIn, na Tria Cosméticos
 *Desenvolvedor full stack, 2026 até hoje*
 
-Sistema de gestão da fábrica. Acompanha a produção desde a chegada da matéria-prima até o produto acabado e a venda: estoque de matéria-prima, embalagem e produto acabado, ordens de produção, rastreabilidade de lote, clientes, fornecedores e relatórios. Trabalho na API em Java/Spring Boot e no sistema web em React.
+Sistema de gestão da fábrica, que acompanha a produção da matéria-prima ao produto acabado e à venda. Trabalho na API em Java/Spring Boot e no sistema web em React.
 
 ### Mercent, na Comercial Almeida
 *Desenvolvimento de ponta a ponta, 2026 até hoje*
@@ -20,17 +20,16 @@ App white-label de vendas para pequenas lojas, em uso na Comercial Almeida, dist
 
 Os dois produtos têm código fechado.
 
-## Regras de negócio que já resolvi
+## Regras de negócio
 
-| Situação | Como ficou no sistema | Onde |
-|---|---|---|
-| Dois caixas vendem as últimas unidades de um lote ao mesmo tempo | A saída trava os lotes no banco e o sistema escolhe sozinho o lote que vence primeiro | [lotrack-api](https://github.com/leoreboucas/lotrack-api) |
-| Alguém lançou a quantidade errada no estoque | Movimentação não se edita nem se apaga (o banco bloqueia). A correção entra como ajuste | [lotrack-api](https://github.com/leoreboucas/lotrack-api) |
-| O fornecedor mudou o preço depois que o dia já foi lançado | Cada item guarda uma cópia do custo daquele momento, e o histórico não muda sozinho | [caixa-do-dia](https://github.com/leoreboucas/caixa-do-dia) |
-| O dono fecha o caixa na manhã seguinte | A tela abre no dia de ontem e as datas seguem o fuso local | [caixa-do-dia](https://github.com/leoreboucas/caixa-do-dia) |
-| Produto desativado volta com o mesmo código de barras | O cadastro antigo é reativado, sem duplicar e sem perder a auditoria | [lotrack-api](https://github.com/leoreboucas/lotrack-api) |
-| Um pedido tenta pular etapa de entrega | Cada mudança de status é validada contra o fluxo e contra quem está pedindo | [logistic-api](https://github.com/leoreboucas/logistic-api) |
-| O aluno pergunta direto ao tutor quem é o culpado | O modelo usa a solução só para avaliar, e a resposta passa por um filtro antes da tela | [detetive-mentor](https://github.com/leoreboucas/detetive-mentor) |
+O que costumo resolver no OrdIn, no Mercent e nos meus projetos:
+
+- **Consistência sob concorrência:** operações simultâneas sobre o mesmo saldo ou pedido sem valor negativo nem registro duplicado.
+- **Histórico confiável:** movimentações imutáveis, correção por ajuste e auditoria do antes e do depois.
+- **Rastreabilidade:** lote, validade e origem acompanhados da entrada até a saída.
+- **Fluxos e permissões:** status que só avançam pelo caminho permitido e ações conforme o perfil do usuário.
+- **Valores e cálculos:** dinheiro em centavos, preço registrado no momento da operação e relatórios que fecham.
+- **IA com limites claros:** LLMs integrados por MCP, com regras sobre o que o modelo pode consultar e responder.
 
 ## Projetos pessoais
 
@@ -44,14 +43,6 @@ Os dois produtos têm código fechado.
 | [anchor-mcp](https://github.com/leoreboucas/anchor-mcp) | Indicadores de pesquisa interna servidos por serviços REST e servidores MCP | Python, PostgreSQL, Docker |
 | [daily-report-flow](https://github.com/leoreboucas/daily-report-flow) | Controle de caixa diário na web, [no ar aqui](https://dailyreportflow.netlify.app) | React, Node.js, Firebase |
 | [personal-finance-api](https://github.com/leoreboucas/personal-finance-api) | Finanças pessoais com exclusão reversível e Swagger | Node.js, Express, PostgreSQL |
-
-## Como eu trabalho
-
-- **Primeiro o processo, depois a tela.** Antes de codar, entendo como a operação acontece hoje.
-- **A regra mora no servidor.** Validação, cálculo e permissão ficam na API.
-- **Histórico não se apaga.** Estoque e caixa viram registro permanente, e erro se corrige com ajuste.
-- **Teste onde a regra está.** Testes ao lado do código e testes de serviço contra banco real quando dá.
-- **Sobe com um comando.** Docker Compose e `.env.example` em todo projeto com backend.
 
 ## Ferramentas
 
