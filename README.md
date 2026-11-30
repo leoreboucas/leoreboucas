@@ -31,4 +31,4 @@ Formado em Análise e Desenvolvimento de Sistemas (2025), cursando pós-graduaç
 
 ## Contato
 
-[LinkedIn](https://linkedin.com/in/leoreboucas) · [leonardoralmeida@hotmail.com](mailto:leonardoralmeida@hotmail.com) · [Portfólio](https://portfoliopessoal-eight.vercel.app)
+[LinkedIn](https://linkedin.com/in/leoreboucas) · [leonardoralmeida@hotmail.com](mailto:leonardoralmeida@hotmail.com) · [Site](https://leoreboucas.github.io)
