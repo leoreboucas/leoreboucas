@@ -1,8 +1,10 @@
 # Leonardo Rebouças
 
-Desenvolvedor backend em Vitória da Conquista, BA. Trabalho com Java/Spring Boot e Node.js/TypeScript, e me interesso mais pela modelagem do domínio e pelas regras de negócio do que pela linguagem em si. Sei o suficiente de React para entregar a tela que consome a API que eu escrevo.
+Desenvolvedor full stack em Vitória da Conquista, BA. Faço a API, a interface web e o app mobile do mesmo produto: Java/Spring Boot ou Node.js no servidor, React na web e React Native com Expo no celular. Nos projetos mais recentes também venho integrando LLMs por MCP.
 
-Formado em Análise e Desenvolvimento de Sistemas (2025), cursando pós-graduação em Desenvolvimento Web no IFBA. Procuro vaga remota como desenvolvedor backend.
+O que me interessa é a regra de negócio. Boa parte do que está aqui nasceu de problemas reais de pequeno comércio, como fechar o caixa do dia, controlar lote e validade e vender por código de barras.
+
+Formado em Análise e Desenvolvimento de Sistemas (2025), cursando pós-graduação em Desenvolvimento Web no IFBA. Aberto a vagas remotas.
 
 ## Projetos
 
@@ -18,11 +20,14 @@ Formado em Análise e Desenvolvimento de Sistemas (2025), cursando pós-graduaç
 
 ## Ferramentas
 
-- **Backend:** Java, Spring Boot, Node.js, Express, TypeScript
-- **Banco de dados:** PostgreSQL, MySQL, MongoDB, Redis, SQLite
-- **Testes:** JUnit, Mockito, Testcontainers, Jest
-- **Frontend:** React, React Native, Tailwind
-- **Infra:** Docker, Docker Compose, Nginx, Git
+- **Linguagens:** TypeScript, Java, JavaScript, Python
+- **Backend:** Spring Boot, Node.js, Express, REST, JWT, WebSocket
+- **Web:** React, Vite, Refine, Tailwind, shadcn/ui, Material UI
+- **Mobile:** React Native, Expo, SQLite offline, Drizzle
+- **IA:** Gemini, MCP, ChromaDB para cache semântico
+- **Banco de dados:** PostgreSQL, MySQL, MongoDB, Redis
+- **Testes:** JUnit, Mockito, Testcontainers, Jest, Vitest
+- **Infra:** Docker, Docker Compose, Nginx, EAS Build
 
 ## Contato
 
