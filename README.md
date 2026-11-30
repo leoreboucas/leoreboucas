@@ -4,7 +4,7 @@ Desenvolvedor full stack em Vitória da Conquista, BA. Faço a API, a interface 
 
 O que me interessa é a regra de negócio. Boa parte do que está aqui nasceu de problemas reais de pequeno comércio, como fechar o caixa do dia, controlar lote e validade e vender por código de barras.
 
-Formado em Análise e Desenvolvimento de Sistemas (2025), cursando pós-graduação em Desenvolvimento Web no IFBA. Aberto a vagas remotas.
+Formado em Análise e Desenvolvimento de Sistemas (2025), cursando pós-graduação em Desenvolvimento Web no IFBA.
 
 ## Projetos
 
