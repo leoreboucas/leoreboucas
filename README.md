@@ -8,12 +8,12 @@ Site: [leoreboucas.github.io](https://leoreboucas.github.io)
 
 ## Experiência
 
-### Tria Cosméticos · OrdIn
+### OrdIn, na Tria Cosméticos
 *Desenvolvedor full stack, 2026 até hoje*
 
 Sistema de gestão da fábrica. Acompanha a produção desde a chegada da matéria-prima até o produto acabado e a venda: estoque de matéria-prima, embalagem e produto acabado, ordens de produção, rastreabilidade de lote, clientes, fornecedores e relatórios. Trabalho na API em Java/Spring Boot e no sistema web em React.
 
-### Comercial Almeida · Mercent
+### Mercent, na Comercial Almeida
 *Desenvolvimento de ponta a ponta, 2026 até hoje*
 
 App white-label de vendas para pequenas lojas, em uso na Comercial Almeida, distribuidora varejista de doces. A venda é feita no balcão pela leitura do código de barras, e cada loja usa o app com o próprio nome, logo e cores. React Native com Expo e TypeScript.
@@ -71,4 +71,4 @@ Os dois produtos têm código fechado.
 
 ## Contato
 
-[LinkedIn](https://linkedin.com/in/leoreboucas) · [leonardoralmeida@hotmail.com](mailto:leonardoralmeida@hotmail.com) · [Site](https://leoreboucas.github.io)
+[LinkedIn](https://linkedin.com/in/leoreboucas) | [leonardoralmeida@hotmail.com](mailto:leonardoralmeida@hotmail.com) | [Site](https://leoreboucas.github.io)
