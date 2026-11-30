@@ -6,7 +6,15 @@ O que me interessa é a regra de negócio. Boa parte do que está aqui nasceu de
 
 Formado em Análise e Desenvolvimento de Sistemas (2025), cursando pós-graduação em Desenvolvimento Web no IFBA.
 
-## Projetos
+## Experiência
+
+**OrdIn** (2026, em andamento): sistema de gestão de uma indústria de cosméticos, da matéria-prima ao produto acabado e à venda. Trabalho como desenvolvedor full stack, na API em Java/Spring Boot e no cliente web em React.
+
+**Mercent** (2026, em andamento): app mobile white-label em React Native para registrar vendas por código de barras, usado no balcão de comércio. Cada loja usa o app com a própria marca.
+
+Os dois têm código fechado.
+
+## Projetos pessoais
 
 | Projeto | Do que se trata | Stack |
 |---|---|---|
